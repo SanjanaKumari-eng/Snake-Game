@@ -1,0 +1,22 @@
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.board{
+    height: 90vmin;
+    width: 90vmin;
+    background: #121212;
+    display: grid;
+    grid-template-columns: repeat(30,1fr);
+    grid-template-rows: repeat(30,1fr);
+}
+.snake{
+    border: 1px solid #121212;
+}
+.food {
+    background: red;
+    border: 1px solid #121212;
+}
